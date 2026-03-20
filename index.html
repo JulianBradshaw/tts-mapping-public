@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Human Space Map - To the Stars</title>
+  </head>
+  <body>
+    <div id="app">
+      <div id="map-root" aria-label="3D human space map"></div>
+
+      <aside id="ui-panel">
+        <header class="panel-header">
+          <p class="eyebrow">To the Stars</p>
+          <h1>Human Space Navigator</h1>
+          <p class="subhead">Interactive 3D chart of known systems and fronts.</p>
+        </header>
+
+        <section class="panel-section controls">
+          <label for="search-input">Search system</label>
+          <div class="search-row">
+            <input id="search-input" list="system-options" type="text" placeholder="e.g. Kepler-37" autocomplete="off" />
+            <button id="search-button" type="button">Find</button>
+          </div>
+          <datalist id="system-options"></datalist>
+
+          <div class="filter-grid">
+            <div>
+              <label for="sector-filter">Sector</label>
+              <select id="sector-filter">
+                <option value="all">All sectors</option>
+              </select>
+            </div>
+            <div>
+              <label for="status-filter">Status</label>
+              <select id="status-filter">
+                <option value="all">All statuses</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="filter-grid single-row">
+            <div>
+              <label for="guide-plane-select">Guide Plane</label>
+              <select id="guide-plane-select">
+                <option value="none">Off</option>
+                <option value="strategic">Human Strategic</option>
+                <option value="galactic">Galactic</option>
+              </select>
+            </div>
+          </div>
+
+          <label class="toggle-row">
+            <input id="incursion-toggle" type="checkbox" checked />
+            <span>Show Incursions</span>
+          </label>
+        </section>
+
+        <section id="selection-panel" class="panel-section details">
+          <h2 id="system-name">No system selected</h2>
+          <p id="system-meta">Click a star marker to inspect details.</p>
+          <p id="system-notes">Use drag to orbit, scroll to zoom, click to pin.</p>
+          <p id="system-tags" class="tags"></p>
+        </section>
+
+        <footer class="panel-footer">
+          <p id="status-line">Ready</p>
+        </footer>
+      </aside>
+
+      <div id="hover-tooltip" hidden></div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

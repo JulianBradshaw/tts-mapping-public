@@ -1,0 +1,854 @@
+{
+  "meta": {
+    "title": "Human Space Map - To the Stars",
+    "units": "light-years",
+    "ftlLyPerDay": 57.1,
+    "radiusLy": 400,
+    "sourceVersion": "2026-03-14T22:37:44.748Z",
+    "sourceFiles": [
+      "human_space_map.md",
+      "human_space_projection.svg"
+    ]
+  },
+  "sectors": [
+    {
+      "id": "euphratic",
+      "name": "Euphratic",
+      "type": "human",
+      "hemisphere": "upper",
+      "angleCenterDeg": 0,
+      "angleStartDeg": 330,
+      "angleEndDeg": 30,
+      "angleWidthDeg": 60,
+      "pairKey": "330-30",
+      "status": "Main warfront; Optatum cluster; Kepler-37 salient",
+      "adjacent": [],
+      "pairedSector": "Tigric"
+    },
+    {
+      "id": "rhine",
+      "name": "Rhine",
+      "type": "human",
+      "hemisphere": "upper",
+      "angleCenterDeg": 60,
+      "angleStartDeg": 30,
+      "angleEndDeg": 90,
+      "angleWidthDeg": 60,
+      "pairKey": "30-90",
+      "status": "Bismarck / X-25 corridor; quieter than the main fronts by 2460",
+      "adjacent": [],
+      "pairedSector": "Mekong"
+    },
+    {
+      "id": "mississippi",
+      "name": "Mississippi",
+      "type": "human",
+      "hemisphere": "upper",
+      "angleCenterDeg": 120,
+      "angleStartDeg": 90,
+      "angleEndDeg": 150,
+      "angleWidthDeg": 60,
+      "pairKey": "90-150",
+      "status": "Canon-confirmed quiet upper-interior sector; paired with Amazon",
+      "adjacent": [],
+      "pairedSector": "Amazon"
+    },
+    {
+      "id": "indus",
+      "name": "Indus",
+      "type": "human",
+      "hemisphere": "upper",
+      "angleCenterDeg": 180,
+      "angleStartDeg": 150,
+      "angleEndDeg": 210,
+      "angleWidthDeg": 60,
+      "pairKey": "150-210",
+      "status": "Settled upper-back sector; Sarnath direction; paired with Ganges",
+      "adjacent": [],
+      "pairedSector": "Ganges"
+    },
+    {
+      "id": "yangtze",
+      "name": "Yangtze",
+      "type": "human",
+      "hemisphere": "upper",
+      "angleCenterDeg": 240,
+      "angleStartDeg": 210,
+      "angleEndDeg": 270,
+      "angleWidthDeg": 60,
+      "pairKey": "210-270",
+      "status": "Raid-prone but not continuously overrun; New California / Yenisei direction",
+      "adjacent": [],
+      "pairedSector": "Congo"
+    },
+    {
+      "id": "huanghe",
+      "name": "Huanghe",
+      "type": "human",
+      "hemisphere": "upper",
+      "angleCenterDeg": 300,
+      "angleStartDeg": 270,
+      "angleEndDeg": 330,
+      "angleWidthDeg": 60,
+      "pairKey": "270-330",
+      "status": "Contested upper frontier; Persepolis direction",
+      "adjacent": [],
+      "pairedSector": "Nile"
+    },
+    {
+      "id": "tigric",
+      "name": "Tigric",
+      "type": "human",
+      "hemisphere": "lower",
+      "angleCenterDeg": 0,
+      "angleStartDeg": 330,
+      "angleEndDeg": 30,
+      "angleWidthDeg": 60,
+      "pairKey": "330-30",
+      "status": "Lower-front war sector; Samsara-facing pressure axis",
+      "adjacent": [],
+      "pairedSector": "Euphratic"
+    },
+    {
+      "id": "mekong",
+      "name": "Mekong",
+      "type": "human",
+      "hemisphere": "lower",
+      "angleCenterDeg": 60,
+      "angleStartDeg": 30,
+      "angleEndDeg": 90,
+      "angleWidthDeg": 60,
+      "pairKey": "30-90",
+      "status": "Sparse lower-front flank",
+      "adjacent": [],
+      "pairedSector": "Rhine"
+    },
+    {
+      "id": "ganges",
+      "name": "Ganges",
+      "type": "human",
+      "hemisphere": "lower",
+      "angleCenterDeg": 180,
+      "angleStartDeg": 150,
+      "angleEndDeg": 210,
+      "angleWidthDeg": 60,
+      "pairKey": "150-210",
+      "status": "Atlas / Aurora incursion route; paired with Indus",
+      "adjacent": [],
+      "pairedSector": "Indus"
+    },
+    {
+      "id": "amazon",
+      "name": "Amazon",
+      "type": "human",
+      "hemisphere": "lower",
+      "angleCenterDeg": 120,
+      "angleStartDeg": 90,
+      "angleEndDeg": 150,
+      "angleWidthDeg": 60,
+      "pairKey": "90-150",
+      "status": "Sparse lower-interior sector; New Athens lies just over this border; paired with Mississippi",
+      "adjacent": [],
+      "pairedSector": "Mississippi"
+    },
+    {
+      "id": "congo",
+      "name": "Congo",
+      "type": "human",
+      "hemisphere": "lower",
+      "angleCenterDeg": 240,
+      "angleStartDeg": 210,
+      "angleEndDeg": 270,
+      "angleWidthDeg": 60,
+      "pairKey": "210-270",
+      "status": "Sparse lower anti-front sector",
+      "adjacent": [],
+      "pairedSector": "Yangtze"
+    },
+    {
+      "id": "nile",
+      "name": "Nile",
+      "type": "human",
+      "hemisphere": "lower",
+      "angleCenterDeg": 300,
+      "angleStartDeg": 270,
+      "angleEndDeg": 330,
+      "angleWidthDeg": 60,
+      "pairKey": "270-330",
+      "status": "Relatively serene safe interior; Nova Terra direction",
+      "adjacent": [],
+      "pairedSector": "Huanghe"
+    },
+    {
+      "id": "taklamakan",
+      "name": "Taklamakan",
+      "type": "alien",
+      "hemisphere": "upper",
+      "angleCenterDeg": 0,
+      "angleStartDeg": 330,
+      "angleEndDeg": 30,
+      "angleWidthDeg": 60,
+      "pairKey": "alien-upper-front",
+      "status": "Deep alien territory beyond the Euphratic front",
+      "adjacent": [],
+      "pairedSector": null
+    },
+    {
+      "id": "saharan",
+      "name": "Saharan",
+      "type": "alien",
+      "hemisphere": "lower",
+      "angleCenterDeg": 0,
+      "angleStartDeg": 330,
+      "angleEndDeg": 30,
+      "angleWidthDeg": 60,
+      "pairKey": "alien-lower-front",
+      "status": "Alien lower-front pressure axis toward Samsara",
+      "adjacent": [],
+      "pairedSector": null
+    }
+  ],
+  "systems": [
+    {
+      "id": "sol",
+      "name": "Sol",
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "distanceLy": 0,
+      "travelDays": null,
+      "sector": "Core",
+      "region": "Core",
+      "status": "core",
+      "realStar": null,
+      "notes": "Earth / origin",
+      "tags": [
+        "core"
+      ],
+      "isMajorLabel": true
+    },
+    {
+      "id": "adept-blue",
+      "name": "Adept Blue",
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "distanceLy": 0,
+      "travelDays": 0.5,
+      "sector": "Sol system",
+      "region": "Sol system",
+      "status": "facility",
+      "realStar": null,
+      "notes": "Gravitonics lab",
+      "tags": [
+        "facility",
+        "sol-system"
+      ],
+      "isMajorLabel": false
+    },
+    {
+      "id": "carthago",
+      "name": "Carthago",
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "distanceLy": 0,
+      "travelDays": 0,
+      "sector": "Core",
+      "region": "Earth orbit",
+      "status": "facility",
+      "realStar": null,
+      "notes": "General Staff HQ",
+      "tags": [
+        "facility",
+        "core",
+        "earth-orbit"
+      ],
+      "isMajorLabel": false
+    },
+    {
+      "id": "new-athens",
+      "name": "New Athens",
+      "x": 8,
+      "y": -6.5,
+      "z": -1.7,
+      "distanceLy": 10.5,
+      "travelDays": 0.2,
+      "sector": "Core",
+      "region": "Core (Amazon dir.)",
+      "status": "settled",
+      "realStar": null,
+      "notes": "Epsilon Eridani",
+      "tags": [
+        "settled",
+        "core",
+        "core-amazon-dir"
+      ],
+      "isMajorLabel": true
+    },
+    {
+      "id": "sarnath",
+      "name": "Sarnath",
+      "x": 33,
+      "y": -60,
+      "z": 139,
+      "distanceLy": 155,
+      "travelDays": 2.7,
+      "sector": "Indus",
+      "region": "Indus",
+      "status": "settled",
+      "realStar": null,
+      "notes": "Zhou vacation compound",
+      "tags": [
+        "settled",
+        "indus"
+      ],
+      "isMajorLabel": false
+    },
+    {
+      "id": "bismarck",
+      "name": "Bismarck",
+      "x": 159,
+      "y": 29.1,
+      "z": 52.1,
+      "distanceLy": 170,
+      "travelDays": 3,
+      "sector": "Rhine",
+      "region": "Rhine",
+      "status": "settled",
+      "realStar": null,
+      "notes": "Erwynmark's Neumalchin",
+      "tags": [
+        "settled",
+        "rhine"
+      ],
+      "isMajorLabel": true
+    },
+    {
+      "id": "atlas",
+      "name": "Atlas",
+      "x": 44,
+      "y": -164.3,
+      "z": -62,
+      "distanceLy": 181,
+      "travelDays": 3.2,
+      "sector": "Ganges",
+      "region": "Ganges",
+      "status": "conquered",
+      "realStar": null,
+      "notes": "Conquered one week after Aurora",
+      "tags": [
+        "conquered",
+        "ganges"
+      ],
+      "isMajorLabel": true
+    },
+    {
+      "id": "eurydome",
+      "name": "Eurydome",
+      "x": -11.6,
+      "y": 135.8,
+      "z": 124,
+      "distanceLy": 184,
+      "travelDays": 3.2,
+      "sector": "Euphratic",
+      "region": "Euphratic",
+      "status": "settled",
+      "realStar": null,
+      "notes": "Earth-side local world near Optatum",
+      "tags": [
+        "settled",
+        "euphratic"
+      ],
+      "isMajorLabel": false
+    },
+    {
+      "id": "optatum",
+      "name": "Optatum",
+      "x": -15.3,
+      "y": 141.1,
+      "z": 142,
+      "distanceLy": 200.8,
+      "travelDays": 3.5,
+      "sector": "Euphratic",
+      "region": "Euphratic",
+      "status": "core",
+      "realStar": null,
+      "notes": "HIP 90813; SIMBAD ICRS position rotated into map frame",
+      "tags": [
+        "core",
+        "euphratic"
+      ],
+      "isMajorLabel": true
+    },
+    {
+      "id": "samsara",
+      "name": "Samsara",
+      "x": 0.4,
+      "y": 178.2,
+      "z": -103,
+      "distanceLy": 205.8,
+      "travelDays": 3.6,
+      "sector": "Tigric",
+      "region": "Tigric",
+      "status": "core",
+      "realStar": null,
+      "notes": "HIP 93002; lower-front Core World",
+      "tags": [
+        "core",
+        "tigric",
+        "core-world"
+      ],
+      "isMajorLabel": true
+    },
+    {
+      "id": "kepler-37",
+      "name": "Kepler-37",
+      "x": 0,
+      "y": 149,
+      "z": 146.5,
+      "distanceLy": 209,
+      "travelDays": 3.7,
+      "sector": "Euphratic",
+      "region": "Euphratic",
+      "status": "deep-frontier",
+      "realStar": null,
+      "notes": "Apollo, Artemis, Orpheus",
+      "tags": [
+        "deep-frontier",
+        "euphratic"
+      ],
+      "isMajorLabel": true
+    },
+    {
+      "id": "nova-terra",
+      "name": "Nova Terra",
+      "x": -192.6,
+      "y": 125.7,
+      "z": -3.9,
+      "distanceLy": 230,
+      "travelDays": 4,
+      "sector": "Nile",
+      "region": "Nile",
+      "status": "core",
+      "realStar": null,
+      "notes": "HIP 74106; safe interior Core World",
+      "tags": [
+        "core",
+        "nile",
+        "core-world"
+      ],
+      "isMajorLabel": true
+    },
+    {
+      "id": "new-california",
+      "name": "New California",
+      "x": -226,
+      "y": -5,
+      "z": 39,
+      "distanceLy": 229,
+      "travelDays": 4,
+      "sector": "Yangtze",
+      "region": "Yangtze",
+      "status": "settled",
+      "realStar": null,
+      "notes": "Settled colony",
+      "tags": [
+        "settled",
+        "yangtze"
+      ],
+      "isMajorLabel": false
+    },
+    {
+      "id": "san-giuseppe",
+      "name": "San Giuseppe",
+      "x": 75,
+      "y": 215.5,
+      "z": 113.1,
+      "distanceLy": 255,
+      "travelDays": 4.5,
+      "sector": "Euphratic",
+      "region": "Euphratic",
+      "status": "warfront",
+      "realStar": null,
+      "notes": "Near warfront",
+      "tags": [
+        "warfront",
+        "euphratic"
+      ],
+      "isMajorLabel": false
+    },
+    {
+      "id": "yenisei",
+      "name": "Yenisei",
+      "x": -280,
+      "y": -40.4,
+      "z": 37.3,
+      "distanceLy": 285,
+      "travelDays": 5,
+      "sector": "Yangtze",
+      "region": "Yangtze",
+      "status": "warfront",
+      "realStar": null,
+      "notes": "Nearby asteroid base",
+      "tags": [
+        "warfront",
+        "yangtze"
+      ],
+      "isMajorLabel": false
+    },
+    {
+      "id": "proj-armstrong",
+      "name": "Proj Armstrong",
+      "x": -75,
+      "y": 248.9,
+      "z": 121.4,
+      "distanceLy": 287,
+      "travelDays": 5,
+      "sector": "Euphratic",
+      "region": "Euphratic / Huanghe edge",
+      "status": "facility",
+      "realStar": null,
+      "notes": "Wormhole facility",
+      "tags": [
+        "facility",
+        "euphratic",
+        "euphratic-huanghe-edge"
+      ],
+      "isMajorLabel": true
+    },
+    {
+      "id": "penglai",
+      "name": "Penglai",
+      "x": -38,
+      "y": 256.4,
+      "z": 129.6,
+      "distanceLy": 290,
+      "travelDays": 5.1,
+      "sector": "Euphratic",
+      "region": "Euphratic",
+      "status": "warfront",
+      "realStar": null,
+      "notes": "Retaken colony",
+      "tags": [
+        "warfront",
+        "euphratic",
+        "retaken"
+      ],
+      "isMajorLabel": true
+    },
+    {
+      "id": "aurora",
+      "name": "Aurora",
+      "x": 77.5,
+      "y": -289.1,
+      "z": -139,
+      "distanceLy": 330,
+      "travelDays": 5.8,
+      "sector": "Ganges",
+      "region": "Ganges",
+      "status": "conquered",
+      "realStar": null,
+      "notes": "First colony conquered",
+      "tags": [
+        "conquered",
+        "ganges"
+      ],
+      "isMajorLabel": true
+    },
+    {
+      "id": "x-25",
+      "name": "X-25",
+      "x": 332,
+      "y": 21.6,
+      "z": 77,
+      "distanceLy": 342,
+      "travelDays": 6,
+      "sector": "Rhine",
+      "region": "Rhine",
+      "status": "deep-frontier",
+      "realStar": null,
+      "notes": "Ordo Illustrata signal",
+      "tags": [
+        "deep-frontier",
+        "rhine"
+      ],
+      "isMajorLabel": true
+    },
+    {
+      "id": "persepolis",
+      "name": "Persepolis",
+      "x": -185,
+      "y": 237.5,
+      "z": 162,
+      "distanceLy": 342,
+      "travelDays": 6,
+      "sector": "Huanghe",
+      "region": "Huanghe",
+      "status": "deep-frontier",
+      "realStar": null,
+      "notes": "Karun system, Medes",
+      "tags": [
+        "deep-frontier",
+        "huanghe"
+      ],
+      "isMajorLabel": true
+    }
+  ],
+  "incursions": [
+    {
+      "id": "ganges-incursion",
+      "name": "Ganges Knife",
+      "kind": "major-offensive",
+      "period": "~2440",
+      "route": "Aurora -> Atlas -> New Athens",
+      "description": "Rapid lower-hemisphere thrust stopped at New Athens",
+      "color": "#cc3333",
+      "points": [
+        {
+          "x": 118,
+          "y": -340,
+          "z": -188
+        },
+        {
+          "x": 77.5,
+          "y": -289.1,
+          "z": -139
+        },
+        {
+          "x": 62,
+          "y": -235,
+          "z": -112
+        },
+        {
+          "x": 44,
+          "y": -164.3,
+          "z": -62
+        },
+        {
+          "x": 26,
+          "y": -96,
+          "z": -26
+        },
+        {
+          "x": 8,
+          "y": -6.5,
+          "z": -1.7
+        }
+      ],
+      "labelPoint": {
+        "x": 62,
+        "y": -128,
+        "z": -52
+      }
+    },
+    {
+      "id": "euphratic-front",
+      "name": "Euphratic Incursion",
+      "kind": "major-front",
+      "period": "2440-2460",
+      "route": "Kepler-37 salient / Optatum cluster",
+      "description": "Main warfront pressing through the Euphratic approach",
+      "color": "#e44545",
+      "apexPoint": {
+        "x": 0,
+        "y": 149,
+        "z": 146.5
+      },
+      "cone": {
+        "baseCenterPoint": {
+          "x": 0,
+          "y": 366.3,
+          "z": 115.1
+        },
+        "baseRadius": 118,
+        "radialSegments": 28,
+        "opacity": 0.12
+      },
+      "points": [
+        {
+          "x": -110,
+          "y": 366.3,
+          "z": 115.1
+        },
+        {
+          "x": 0,
+          "y": 149,
+          "z": 146.5
+        },
+        {
+          "x": 110,
+          "y": 366.3,
+          "z": 115.1
+        }
+      ],
+      "labelPoint": {
+        "x": 0,
+        "y": 303.1,
+        "z": 111.3
+      }
+    },
+    {
+      "id": "saharan-offensive",
+      "name": "Saharan Offensive",
+      "kind": "human-counteroffensive",
+      "period": "mid-war",
+      "route": "Samsara -> outer lower-front",
+      "description": "Human counterattack launched in response to the Tigric Attack",
+      "color": "#ff9a66",
+      "points": [
+        {
+          "x": 14,
+          "y": 192,
+          "z": -112
+        },
+        {
+          "x": 92,
+          "y": 255,
+          "z": -138
+        },
+        {
+          "x": 170,
+          "y": 348,
+          "z": -172
+        }
+      ],
+      "labelPoint": {
+        "x": 126,
+        "y": 255,
+        "z": -160
+      }
+    },
+    {
+      "id": "tigric-attack",
+      "name": "Tigric Attack",
+      "kind": "alien-offensive",
+      "period": "mid-war",
+      "route": "Secondary lower-front axis -> Samsara",
+      "description": "Nearby parallel attack line on the other side of the Saharan push",
+      "color": "#ff8a66",
+      "points": [
+        {
+          "x": 139,
+          "y": 362,
+          "z": -154
+        },
+        {
+          "x": 71,
+          "y": 268,
+          "z": -132
+        },
+        {
+          "x": 3,
+          "y": 194,
+          "z": -109
+        }
+      ],
+      "labelPoint": {
+        "x": 78,
+        "y": 276,
+        "z": -142
+      }
+    },
+    {
+      "id": "rhine-probe",
+      "name": "Rhine Probe",
+      "kind": "probe",
+      "period": "early war",
+      "route": "Outer Rhine -> Bismarck",
+      "description": "Reached Bismarck with weak support",
+      "color": "#ff7e2d",
+      "points": [
+        {
+          "x": 400,
+          "y": 85,
+          "z": 8.3
+        },
+        {
+          "x": 250,
+          "y": 57.1,
+          "z": 19.9
+        },
+        {
+          "x": 159,
+          "y": 29.1,
+          "z": 52.1
+        }
+      ]
+    },
+    {
+      "id": "huanghe-probing",
+      "name": "Huanghe Probing",
+      "kind": "probe",
+      "period": "ongoing",
+      "route": "Outer Huanghe -> Persepolis",
+      "description": "Contested frontier pressure near Persepolis",
+      "color": "#ff7e2d",
+      "points": [
+        {
+          "x": -380,
+          "y": 353.1,
+          "z": 81.4
+        },
+        {
+          "x": -300,
+          "y": 319.6,
+          "z": 111.1
+        },
+        {
+          "x": -185,
+          "y": 237.5,
+          "z": 162
+        }
+      ]
+    },
+    {
+      "id": "yangtze-raids",
+      "name": "Yangtze Raids",
+      "kind": "raid",
+      "period": "sporadic",
+      "route": "Outer Yangtze -> New California",
+      "description": "Occasional long-distance incursions rather than sustained conquest",
+      "color": "#996633",
+      "points": [
+        {
+          "x": -420,
+          "y": 101.3,
+          "z": -8.5
+        },
+        {
+          "x": -330,
+          "y": 59.5,
+          "z": -9.7
+        },
+        {
+          "x": -226,
+          "y": -5,
+          "z": 39
+        }
+      ]
+    }
+  ],
+  "enums": {
+    "statuses": [
+      "conquered",
+      "core",
+      "deep-frontier",
+      "facility",
+      "settled",
+      "warfront"
+    ],
+    "sectorsReferencedBySystems": [
+      "Core",
+      "Euphratic",
+      "Ganges",
+      "Huanghe",
+      "Indus",
+      "Nile",
+      "Rhine",
+      "Sol system",
+      "Tigric",
+      "Yangtze"
+    ]
+  }
+}

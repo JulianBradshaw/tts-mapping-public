@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-560 -560 1120 1160" role="img" aria-labelledby="title desc">
+  <title id="title">Human Space Projection</title>
+  <desc id="desc">Simplified top-down x/y projection of human space. The 3D map and markdown table are authoritative; z is omitted here.</desc>
+  <defs>
+    <style>
+      .bg { fill: #07101d; }
+      .frame { fill: none; stroke: #6b7f98; stroke-width: 1.6; stroke-dasharray: 12 8; opacity: 0.9; }
+      .ring { fill: none; stroke: #45566d; stroke-width: 1; stroke-dasharray: 6 8; opacity: 0.8; }
+      .sector { stroke: #38485c; stroke-width: 1; stroke-dasharray: 5 8; opacity: 0.6; }
+      .sector-label { fill: #8da4c4; font: 700 16px Bahnschrift, 'Trebuchet MS', 'Segoe UI', sans-serif; letter-spacing: 1.4px; text-anchor: middle; opacity: 0.72; }
+      .title { fill: #e5eefb; font: 700 28px Bahnschrift, 'Trebuchet MS', 'Segoe UI', sans-serif; text-anchor: middle; }
+      .subtitle { fill: #9cb5d2; font: 14px Bahnschrift, 'Trebuchet MS', 'Segoe UI', sans-serif; text-anchor: middle; }
+      .note { fill: #879bb7; font: 12px Bahnschrift, 'Trebuchet MS', 'Segoe UI', sans-serif; text-anchor: middle; }
+      .legend-text { fill: #cfe0f8; font: 12px Bahnschrift, 'Trebuchet MS', 'Segoe UI', sans-serif; }
+      .distance { fill: #8397b3; font: 11px Bahnschrift, 'Trebuchet MS', 'Segoe UI', sans-serif; text-anchor: middle; }
+      .label-major { fill: #ffd18a; font: 700 13px Bahnschrift, 'Trebuchet MS', 'Segoe UI', sans-serif; }
+      .core { fill: #ffd166; }
+      .settled { fill: #66cc66; }
+      .warfront { fill: #ff9933; }
+      .deep-frontier { fill: #ff4422; }
+      .conquered { fill: #9944cc; }
+      .facility { fill: #6699ff; }
+    </style>
+  </defs>
+
+  <rect class="bg" x="-560" y="-560" width="1120" height="1160" />
+
+  <text class="title" x="0" y="-520">Human Space Projection</text>
+  <text class="subtitle" x="0" y="-496">Simplified top-down x/y reference only</text>
+
+  <circle class="ring" cx="0" cy="0" r="110" />
+  <circle class="ring" cx="0" cy="0" r="220" />
+  <circle class="ring" cx="0" cy="0" r="330" />
+  <circle class="frame" cx="0" cy="0" r="440" />
+
+  <text class="distance" x="88" y="84">100 ly</text>
+  <text class="distance" x="166" y="165">200 ly</text>
+  <text class="distance" x="246" y="246">300 ly</text>
+  <text class="distance" x="332" y="332">400 ly frontier</text>
+
+  <line class="sector" x1="0" y1="0" x2="-220" y2="-381" />
+  <line class="sector" x1="0" y1="0" x2="220" y2="-381" />
+  <line class="sector" x1="0" y1="0" x2="440" y2="0" />
+  <line class="sector" x1="0" y1="0" x2="220" y2="381" />
+  <line class="sector" x1="0" y1="0" x2="-220" y2="381" />
+  <line class="sector" x1="0" y1="0" x2="-440" y2="0" />
+
+  <text class="sector-label" x="0" y="-490">EUPHRATIC / TIGRIC</text>
+  <text class="sector-label" x="424" y="-245">RHINE / MEKONG</text>
+  <text class="sector-label" x="424" y="245">MISSISSIPPI / AMAZON</text>
+  <text class="sector-label" x="0" y="490">INDUS / GANGES</text>
+  <text class="sector-label" x="-424" y="245">YANGTZE / CONGO</text>
+  <text class="sector-label" x="-424" y="-245">HUANGHE / NILE</text>
+
+  <g>
+    <circle class="core" cx="0" cy="0" r="5.5" />
+    <text class="label-major" x="12" y="-10">Sol</text>
+
+    <circle class="settled" cx="8.8" cy="7.2" r="4.2" />
+    <text class="label-major" x="22" y="2">New Athens</text>
+
+    <circle class="core" cx="-16.8" cy="-155.2" r="5.5" />
+    <text class="label-major" x="-32" y="-166">Optatum</text>
+
+    <circle class="deep-frontier" cx="0" cy="-163.9" r="4.7" />
+    <text class="label-major" x="10" y="-176">Kepler-37</text>
+
+    <circle class="core" cx="0.4" cy="-196.0" r="5.5" />
+    <text class="label-major" x="10" y="-208">Samsara</text>
+
+    <circle class="core" cx="-211.9" cy="-138.3" r="5.5" />
+    <text class="label-major" x="-244" y="-149">Nova Terra</text>
+
+    <circle class="settled" cx="174.9" cy="-32.0" r="4.2" />
+    <text class="label-major" x="188" y="-42">Bismarck</text>
+
+    <circle class="conquered" cx="48.4" cy="180.7" r="4.8" />
+    <text class="label-major" x="20" y="172">Atlas</text>
+
+    <circle class="conquered" cx="85.3" cy="318.0" r="4.8" />
+    <text class="label-major" x="62" y="309">Aurora</text>
+
+    <circle class="facility" cx="-82.5" cy="-273.8" r="4.2" />
+    <text class="label-major" x="-122" y="-286">Proj Armstrong</text>
+
+    <circle class="warfront" cx="-41.8" cy="-282.0" r="4.2" />
+    <text class="label-major" x="-58" y="-295">Penglai</text>
+
+    <circle class="deep-frontier" cx="365.2" cy="-23.8" r="4.7" />
+    <text class="label-major" x="380" y="-34">X-25</text>
+
+    <circle class="deep-frontier" cx="-203.5" cy="-261.3" r="4.7" />
+    <text class="label-major" x="-234" y="-273">Persepolis</text>
+  </g>
+
+  <g transform="translate(-520, 462)">
+    <text class="legend-text" x="0" y="0">Legend</text>
+    <circle class="core" cx="0" cy="20" r="5" />
+    <text class="legend-text" x="14" y="24">Core</text>
+    <circle class="settled" cx="0" cy="42" r="4" />
+    <text class="legend-text" x="14" y="46">Settled</text>
+    <circle class="warfront" cx="0" cy="64" r="4" />
+    <text class="legend-text" x="14" y="68">Warfront</text>
+    <circle class="deep-frontier" cx="0" cy="86" r="4.5" />
+    <text class="legend-text" x="14" y="90">Deep frontier</text>
+    <circle class="conquered" cx="0" cy="108" r="4.5" />
+    <text class="legend-text" x="14" y="112">Conquered</text>
+    <circle class="facility" cx="0" cy="130" r="4" />
+    <text class="legend-text" x="14" y="134">Facility</text>
+  </g>
+
+  <text class="note" x="0" y="548">Top-down x/y projection only. z is omitted. The 3D map and markdown coordinate table are authoritative.</text>
+  <text class="note" x="0" y="566">400 ly radius | max human FTL baseline ~57.1 ly/day | sector labels shown as upper/lower azimuth pairs</text>
+</svg>

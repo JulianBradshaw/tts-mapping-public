@@ -1,0 +1,18 @@
+{
+  "name": "tts-human-space-map",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "data:build": "node scripts/build_data.mjs",
+    "dev": "npm run data:build && vite",
+    "build": "npm run data:build && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "three": "^0.181.0"
+  },
+  "devDependencies": {
+    "vite": "^7.3.1"
+  }
+}
