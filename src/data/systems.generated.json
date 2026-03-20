@@ -4,7 +4,7 @@
     "units": "light-years",
     "ftlLyPerDay": 57.1,
     "radiusLy": 400,
-    "sourceVersion": "2026-03-14T22:37:44.748Z",
+    "sourceVersion": "2026-03-20T02:49:35.214Z",
     "sourceFiles": [
       "human_space_map.md",
       "human_space_projection.svg"

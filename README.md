@@ -2,6 +2,8 @@
 
 Interactive 3D map for the *To the Stars* human space setting, built with Three.js + Vite.
 
+![Human Space Navigator screenshot](docs/screenshot.png)
+
 ## Features (v1)
 
 - 3D star/system map with orbit + zoom controls
@@ -45,7 +47,7 @@ npm run data:build
 
 ## Data Pipeline Notes
 
-- `human_space_map.md` remains lore-authoritative.
+- `human_space_map.md` is the source of truth.
 - `human_space_projection.svg` is only a quick-reference projection and intentionally omits `z`.
 - The incursion catalog also lives in `human_space_map.md`; the generator only keeps rendering geometry and styling in code.
 - If the system table includes `z (ly)`, markdown values are used directly as authoritative 3D coordinates.
