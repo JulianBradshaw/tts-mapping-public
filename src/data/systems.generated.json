@@ -4,7 +4,7 @@
     "units": "light-years",
     "ftlLyPerDay": 57.1,
     "radiusLy": 400,
-    "sourceVersion": "2026-03-20T02:49:35.214Z",
+    "sourceVersion": "2026-07-25T07:34:37.722Z",
     "sourceFiles": [
       "human_space_map.md",
       "human_space_projection.svg"
@@ -760,14 +760,24 @@
       "color": "#ff7e2d",
       "points": [
         {
-          "x": 400,
-          "y": 85,
-          "z": 8.3
+          "x": 230,
+          "y": 360,
+          "z": 120
         },
         {
-          "x": 250,
-          "y": 57.1,
-          "z": 19.9
+          "x": 179.8,
+          "y": 283,
+          "z": 110.4
+        },
+        {
+          "x": 151.2,
+          "y": 202.2,
+          "z": 95.9
+        },
+        {
+          "x": 144.3,
+          "y": 117.6,
+          "z": 76.5
         },
         {
           "x": 159,
